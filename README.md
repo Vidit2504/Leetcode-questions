@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Vidit2504/Leetcode-questions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Vidit2504/Leetcode-questions/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/Vidit2504/Leetcode-questions/tree/master/0054-spiral-matrix) |
+| [0078-subsets](https://github.com/Vidit2504/Leetcode-questions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Vidit2504/Leetcode-questions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Vidit2504/Leetcode-questions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Vidit2504/Leetcode-questions/tree/master/0268-missing-number) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Vidit2504/Leetcode-questions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Vidit2504/Leetcode-questions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Vidit2504/Leetcode-questions/tree/master/0268-missing-number) |
 ## Matrix
@@ -127,4 +129,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1114-print-in-order](https://github.com/Vidit2504/Leetcode-questions/tree/master/1114-print-in-order) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Vidit2504/Leetcode-questions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
