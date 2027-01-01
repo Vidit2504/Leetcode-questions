@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Vidit2504/Leetcode-questions/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/Vidit2504/Leetcode-questions/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/Vidit2504/Leetcode-questions/tree/master/0078-subsets) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Vidit2504/Leetcode-questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/Vidit2504/Leetcode-questions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Vidit2504/Leetcode-questions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Vidit2504/Leetcode-questions/tree/master/0268-missing-number) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Vidit2504/Leetcode-questions/tree/master/0035-search-insert-position) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Vidit2504/Leetcode-questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/Vidit2504/Leetcode-questions/tree/master/0268-missing-number) |
 ## Concurrency
 |  |
